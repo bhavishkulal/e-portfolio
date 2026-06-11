@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavish Bellare</title>
+  <meta name="description" content="Portfolio of Bhavish Bellare — Computer Science student at REVA University, Python intern, chess strategist, and tech enthusiast from Dakshina Kannada, Karnataka." />
+  <meta name="keywords" content="Bhavish Bellare, Portfolio, Computer Science, REVA University, Python, C, C++, Chess, Bengaluru" />
+  <meta name="author" content="Bhavish Bellare" />
+  <meta property="og:title" content="Bhavish Bellare — Portfolio" />
+  <meta property="og:description" content="Portfolio of Bhavish Bellare — CS student, Python intern, tech enthusiast." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2f2f2f" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2210%22 fill=%22%232f2f2f%22/><text y=%2272%22 x=%2218%22 font-family=%22Georgia,serif%22 font-size=%2268%22 font-weight=%22bold%22 fill=%22%23f5f5f5%22>B</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=New+Amsterdam&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="dark">
+
+  <!-- ===== LANDING PAGE ===== -->
+  <section class="landing-container" id="home">
+    <h1 class="landing-text">Bhavish Bellare</h1>
+    <p class="landing-sub-text">
+      <span id="typewriter-text"></span><span class="caret">|</span>
+    </p>
+    <button class="scroll-indicator" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" aria-label="Scroll down">
+      <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </button>
+  </section>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header class="header" id="main-header">
+    <a href="#home" class="logo-text">BB</a>
+    <div class="nav-links">
+      <nav aria-label="Main navigation">
+        <ul class="nav-links-ul">
+          <li><a href="#about" class="nav-link-item">ABOUT</a></li>
+          <li><a href="#experience" class="nav-link-item">EXPERIENCE</a></li>
+          <li><a href="#education" class="nav-link-item">EDUCATION</a></li>
+          <li><a href="#contact" class="nav-link-item">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="themeToggleButton" id="theme-toggle-desktop" aria-label="Toggle light/dark theme">
+        <svg id="sun-icon-desktop" class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg id="moon-icon-desktop" class="theme-icon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN LAYOUT ===== -->
+  <div class="main-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="about">
+
+      <!-- Profile Avatar -->
+      <div class="profile-photo" aria-hidden="true">
+        <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background -->
+          <rect width="220" height="220" fill="#1a1a1a" rx="16"/>
+          <!-- Grid lines -->
+          <g stroke="#252525" stroke-width="1">
+            <line x1="0" y1="44" x2="220" y2="44"/><line x1="0" y1="88" x2="220" y2="88"/>
+            <line x1="0" y1="132" x2="220" y2="132"/><line x1="0" y1="176" x2="220" y2="176"/>
+            <line x1="44" y1="0" x2="44" y2="220"/><line x1="88" y1="0" x2="88" y2="220"/>
+            <line x1="132" y1="0" x2="132" y2="220"/><line x1="176" y1="0" x2="176" y2="220"/>
+          </g>
+          <!-- Chess knight silhouette (pixel art) -->
+          <rect x="90" y="44" width="44" height="22" fill="#e8e8e8"/>
+          <rect x="78" y="66" width="66" height="22" fill="#e8e8e8"/>
+          <rect x="100" y="88" width="55" height="66" fill="#e8e8e8"/>
+          <rect x="78" y="154" width="88" height="22" fill="#e8e8e8"/>
+          <!-- Knight eye -->
+          <rect x="94" y="72" width="14" height="14" fill="#e7a41e"/>
+          <!-- Code brackets -->
+          <path d="M30 90 L14 110 L30 130" stroke="#e7a41e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M190 90 L206 110 L190 130" stroke="#e7a41e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Python symbol -->
+          <text x="36" y="185" font-family="monospace" font-size="11" fill="#5db8e8">py</text>
+          <text x="160" y="50" font-family="monospace" font-size="11" fill="#5db8e8">++</text>
+        </svg>
+      </div>
+
+      <h1>Bhavish Bellare</h1>
+
+      <!-- Social Links -->
+      <div class="social-media-links">
+        <a href="https://www.linkedin.com/in/bhavish-bellare-666417320" target="_blank" rel="noopener noreferrer" class="social-media-link" title="LinkedIn" aria-label="LinkedIn Profile">
+          <svg class="icon linkedin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/bhavishkulal" target="_blank" rel="noopener noreferrer" class="social-media-link" title="GitHub" aria-label="GitHub Profile">
+          <svg class="icon github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="mailto:itsmebhavish@gmail.com" class="social-media-link" title="Email" aria-label="Send Email">
+          <svg class="icon email-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- About Text -->
+      <div class="about-me-text">
+        <p>I'm a passionate Computer Science student at REVA University, Bengaluru, driven by curiosity and a love for technology.</p>
+        <p>Having grown up in Bellare, Dakshina Kannada, and studied at Karnataka Public School and Trisha Vidya PU College, Udupi — I've built a strong foundation in STEM with 100% in Mathematics.</p>
+        <p>I love building projects with Python, exploring automation, and thinking through problems like a chess player — strategically and patiently.</p>
+        <p>Currently seeking opportunities to grow as an engineer and collaborate with like-minded builders.</p>
+      </div>
+
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <div class="right-column">
+
+      <!-- ===== EXPERIENCE SECTION ===== -->
+      <section class="section-block experience-section" id="experience">
+        <h1>EXPERIENCE</h1>
+        <div class="experience-cards">
+
+          <div class="experience-card">
+            <div class="card-header-row">
+              <h2>Python Intern</h2>
+              <span class="card-date">Dec 2025 – Mar 2026</span>
+            </div>
+            <div class="organization-link">
+              <h3>KGE Technologies Pvt Ltd</h3>
+              <span class="card-location">· Bengaluru, KA</span>
+            </div>
+            <ul>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Developed proof-of-concept Python automation scripts for business workflow optimization.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Built file directory automation pipelines, verified segment allocations, and handled error scenarios.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Gained hands-on understanding of production constraints — error handling, scalability, and iteration cycles.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Collaborated with team leads to refine solutions and bridge gap between prototype and deployment-ready code.</span>
+              </li>
+            </ul>
+            <div class="skills-container">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">NumPy</span>
+              <span class="skill-pill">Automation</span>
+              <span class="skill-pill">File I/O</span>
+              <span class="skill-pill">Error Handling</span>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="card-header-row">
+              <h2>Grocery Clerk</h2>
+              <span class="card-date">Apr 2022 – Jun 2022</span>
+            </div>
+            <div class="organization-link">
+              <h3>Panchami Traders</h3>
+              <span class="card-location">· Bellare, KA</span>
+            </div>
+            <ul>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Managed inventory control, stock audits, and optimized physical storage layouts.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Built early foundations in operations, organization, and logistical problem-solving.</span>
+              </li>
+            </ul>
+            <div class="skills-container">
+              <span class="skill-pill">Operations</span>
+              <span class="skill-pill">Inventory</span>
+              <span class="skill-pill">Problem Solving</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== EDUCATION SECTION ===== -->
+      <section class="section-block education-section" id="education">
+        <h1>EDUCATION</h1>
+        <div class="experience-cards">
+
+          <div class="experience-card">
+            <div class="card-header-row">
+              <h2>REVA University</h2>
+              <span class="card-date">Sep 2025 – Oct 2029</span>
+            </div>
+            <h3>B.Tech — Computer Science &amp; Engineering</h3>
+            <ul>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Currently in 1st year, studying core CS fundamentals in Bengaluru.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Focus areas: Data Structures, Algorithms, C/C++ Systems Programming, and Mathematics.</span>
+              </li>
+            </ul>
+            <div class="skills-container">
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">DSA</span>
+              <span class="skill-pill">Mathematics</span>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="card-header-row">
+              <h2>Trisha Vidya PU College</h2>
+              <span class="card-date">Mar 2022 – Mar 2025</span>
+            </div>
+            <h3>Pre-University · PCMCS — Udupi, KA</h3>
+            <ul>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Studied Physics, Chemistry, Mathematics, Computer Science.</span>
+              </li>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Achieved <strong>100% in Mathematics</strong>. Built early programming foundations.</span>
+              </li>
+            </ul>
+            <div class="skills-container">
+              <span class="skill-pill">Mathematics</span>
+              <span class="skill-pill">Physics</span>
+              <span class="skill-pill">Chemistry</span>
+              <span class="skill-pill">Computer Science</span>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="card-header-row">
+              <h2>Karnataka Public School</h2>
+              <span class="card-date">Mar 2017 – Apr 2022</span>
+            </div>
+            <h3>Secondary School · Bellare, Dakshina Kannada</h3>
+            <ul>
+              <li>
+                <svg class="careticon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21"/></svg>
+                <span>Completed SSLC with distinction. Sparked early interest in computers and problem-solving.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== SKILLS SECTION ===== -->
+      <section class="section-block skills-section" id="skills">
+        <h1>SKILLS</h1>
+        <div class="skills-grid">
+
+          <div class="experience-card skill-card">
+            <h2>Languages</h2>
+            <div class="skills-container">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">SQL (Basic)</span>
+              <span class="skill-pill">HTML/CSS</span>
+            </div>
+          </div>
+
+          <div class="experience-card skill-card">
+            <h2>Tools &amp; Libraries</h2>
+            <div class="skills-container">
+              <span class="skill-pill">NumPy</span>
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Linux CLI</span>
+            </div>
+          </div>
+
+          <div class="experience-card skill-card">
+            <h2>Core Concepts</h2>
+            <div class="skills-container">
+              <span class="skill-pill">Data Structures</span>
+              <span class="skill-pill">Algorithms</span>
+              <span class="skill-pill">OOP</span>
+              <span class="skill-pill">Automation</span>
+              <span class="skill-pill">Problem Solving</span>
+            </div>
+          </div>
+
+          <div class="experience-card skill-card">
+            <h2>Interests</h2>
+            <div class="skills-container">
+              <span class="skill-pill">Chess</span>
+              <span class="skill-pill">AI/ML</span>
+              <span class="skill-pill">Open Source</span>
+              <span class="skill-pill">System Design</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== CONTACT SECTION ===== -->
+      <section class="section-block contact-section contactme" id="contact">
+        <h1>CONTACT ME</h1>
+
+        <div class="contact-grid">
+
+          <div class="experience-card contact-card">
+            <h2>Get in Touch</h2>
+            <p class="contact-desc">I'm currently open to internships, collaborations, and learning opportunities. Let's connect!</p>
+            <div class="contact-items">
+              <a href="mailto:itsmebhavish@gmail.com" class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/>
+                </svg>
+                <span>itsmebhavish@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/bhavish-bellare-666417320" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+                <span>bhavish-bellare-666417320</span>
+              </a>
+              <a href="https://github.com/bhavishkulal" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>bhavishkulal</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="experience-card contact-card location-card">
+            <h2>Location</h2>
+            <div class="location-info">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <p class="location-primary">Bengaluru, Karnataka</p>
+                <p class="location-secondary">Originally from Bellare, Dakshina Kannada</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>© 2026 Bhavish Bellare · Built with ♟ &amp; ☕</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ===== MOBILE BOTTOM NAVIGATION BAR ===== -->
+  <nav class="bottom-bar" id="bottom-bar" aria-label="Mobile navigation">
+    <div class="bottom-bar-ul">
+
+      <a href="#about" class="bottom-bar-item" data-target="about" aria-label="About">
+        <svg class="bottom-bar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+        </svg>
+        <span>ABOUT</span>
+      </a>
+
+      <a href="#experience" class="bottom-bar-item" data-target="experience" aria-label="Experience">
+        <svg class="bottom-bar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+        </svg>
+        <span>WORK</span>
+      </a>
+
+      <a href="#education" class="bottom-bar-item" data-target="education" aria-label="Education">
+        <svg class="bottom-bar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>
+        </svg>
+        <span>EDU</span>
+      </a>
+
+      <a href="#contact" class="bottom-bar-item" data-target="contact" aria-label="Contact">
+        <svg class="bottom-bar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+        </svg>
+        <span>UPLINK</span>
+      </a>
+
+      <button class="bottom-bar-item" id="theme-toggle-mobile" aria-label="Toggle theme">
+        <svg id="sun-icon-mobile" class="bottom-bar-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg id="moon-icon-mobile" class="bottom-bar-item-icon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <span>THEME</span>
+      </button>
+
+    </div>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

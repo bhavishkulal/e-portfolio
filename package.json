@@ -1,0 +1,15 @@
+{
+  "name": "bhavish-bellare-portfolio",
+  "version": "1.0.0",
+  "description": "Bhavish Bellare Portfolio Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "author": "Bhavish Bellare",
+  "license": "ISC"
+}
